@@ -2,7 +2,7 @@
 
 Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA 200-301** exam, organized by exam domain. Each lab folder contains a README (objective, topology, addressing, configuration, verification, takeaways), a topology image, and the `.pkt` file.
 
-**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 22 of 49 labs documented
+**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 23 of 49 labs documented
 
 ## 2.0 Network Access
 
@@ -12,6 +12,7 @@ Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA
 | 02 | [VLANs, ROAS, DHCP Relay & ACL](02-network-access/02-vlan-roas-dhcp-acl/) | 802.1Q trunks, router-on-a-stick, ip helper-address, inter-VLAN ACL | 2026-08-16 |
 | 03 | [STP Port Election, PortFast & BPDU Guard](02-network-access/03-stp-port-election/) | Root bridge, root/designated/blocked ports, tie-breakers, PortFast, BPDU guard | 2026-09-02 |
 | 04 | [Wireless AP Setup (SOHO)](02-network-access/04-wireless-ap-soho/) | WPA2-Personal, SOHO router roles, NAT, EIGRP ISP, DNS test | 2026-09-04 |
+| 05 | [Wireless LAN Controller (WLC)](02-network-access/05-wlc-lightweight-aps/) | WLC-3504, 4 lightweight APs, CAPWAP, WPA2-PSK WLANs, AP failover | 2026-09-06 |
 
 ## 3.0 IP Connectivity
 
