@@ -2,7 +2,7 @@
 
 Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA 200-301** exam, organized by exam domain. Each lab folder contains a README (objective, topology, addressing, configuration, verification, takeaways), a topology image, and the `.pkt` file.
 
-**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 24 of 49 labs documented
+**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 25 of 49 labs documented
 
 ## 2.0 Network Access
 
@@ -24,6 +24,7 @@ Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA
 | 03 | [HSRP](03-ip-connectivity/03-hsrp/) | Virtual gateway, active/standby election, failover | 2026-08-06 |
 | 04 | [OSPF Multi-Area](03-ip-connectivity/04-ospf-multi-area/) | Areas 0/1/2, ABRs, router IDs, neighbor states, DR/BDR | 2026-08-11 |
 | 05 | [Static Routing](03-ip-connectivity/05-static-routing/) | Next-hop static routes, 3 sites, default route alternative | 2026-08-13 |
+| 06 | [Static Routing & DHCP Relay](03-ip-connectivity/06-static-routing-dhcp-relay/) | 4-router ring, 3 LANs, full static routing, ECMP, central DHCP via ip helper-address | 2026-09-21 |
 
 ## 4.0 IP Services
 
