@@ -2,7 +2,7 @@
 
 Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA 200-301** exam, organized by exam domain. Each lab folder contains a README (objective, topology, addressing, configuration, verification, takeaways), a topology image, and the `.pkt` file.
 
-**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 28 of 49 labs documented
+**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 29 of 49 labs documented
 
 ## 2.0 Network Access
 
@@ -17,6 +17,7 @@ Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA
 | 07 | [Router-on-a-Stick with Central DHCP](02-network-access/07-roas-central-dhcp/) | 4 VLANs on /26 subnets, 802.1Q subinterfaces, native VLAN, ip helper-address to one server | 2026-09-30 |
 | 08 | [Inter-VLAN Routing with a Layer 3 Switch](02-network-access/08-intervlan-l3-switch/) | 3560 SVIs, ip routing, routed port, /30 uplink, default and summary routes, DTP | 2026-10-06 |
 | 09 | [RSTP Port Roles & Link Types](02-network-access/09-rstp-port-roles/) | Rapid PVST+, root/designated/alternate/backup roles, cost and bridge-ID tie-breaks, P2p/shared/edge | 2026-10-17 |
+| 10 | [EtherChannel: LACP, PAgP, Layer 3 & Load-Balancing](02-network-access/10-etherchannel-l3-load-balance/) | LACP/PAgP/static modes, L2 trunk and L3 routed channels, static routes, src-dst-ip load-balance | 2026-10-18 |
 
 ## 3.0 IP Connectivity
 
