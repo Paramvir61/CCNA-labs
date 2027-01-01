@@ -3,6 +3,8 @@
 **CCNA 200-301 Domain:** 2.0 Network Access (2.4 EtherChannel, LACP) · 3.0 IP Connectivity (3.3 static routing)
 **Tool:** Cisco Packet Tracer · **Date:** 2026-10-18 · **File:** [`lab.pkt`](lab.pkt)
 
+> **Credit:** This lab is based on the Day 23 Lab (Configuring EtherChannel) exercise from [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) free CCNA 200-301 course. Lecture video: [EtherChannel, Day 23](https://www.youtube.com/watch?v=xuo69Joy_Nc). The topology and questions are his; the configuration, answers and write-up are my own. Lab files are available from [jeremysitlab.com](https://jeremysitlab.com/flashcards-labs).
+
 ## Objective
 
 Build three EtherChannels, one of each kind: a Layer 2 LACP trunk, a Layer 2 PAgP trunk and a Layer 3 static channel between two distribution switches. Route between the two LANs over the Layer 3 channel, and change the load-balancing method from the default to source/destination IP.

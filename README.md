@@ -56,3 +56,7 @@ Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA
 ## How to open the labs
 
 Install [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer) (free with a Cisco Networking Academy account), then open `lab.pkt` in any lab folder.
+
+## Credits
+
+Some labs are based on exercises from [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) free CCNA 200-301 course, credited in each lab's README. All configurations, answers and write-ups are my own.

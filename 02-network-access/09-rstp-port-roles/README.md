@@ -3,6 +3,8 @@
 **CCNA 200-301 Domain:** 2.0 Network Access (2.5 Rapid PVST+ spanning tree)
 **Tool:** Cisco Packet Tracer · **Date:** 2026-10-17 · **File:** [`lab.pkt`](lab.pkt)
 
+> **Credit:** This lab is based on the Day 22 Lab (Rapid STP) exercise from [Jeremy's IT Lab](https://www.youtube.com/@JeremysITLab) free CCNA 200-301 course. Lecture video: [Rapid Spanning Tree Protocol, Day 22](https://www.youtube.com/watch?v=EpazNsLlPps). The topology and questions are his; the configuration, answers and write-up are my own. Lab files are available from [jeremysitlab.com](https://jeremysitlab.com/flashcards-labs).
+
 ## Objective
 
 Work out every RSTP port role in a four-switch topology by hand, then confirm with the CLI. The lab includes two hubs, which create the RSTP **backup** port role and **shared** link type that don't appear on switch-only links.
