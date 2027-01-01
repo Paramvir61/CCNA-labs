@@ -2,7 +2,7 @@
 
 Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA 200-301** exam, organized by exam domain. Each lab folder contains a README (objective, topology, addressing, configuration, verification, takeaways), a topology image, and the `.pkt` file.
 
-**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 29 of 49 labs documented
+**Author:** Paramvir · **Tool:** Cisco Packet Tracer · **Progress:** 30 of 49 labs documented
 
 ## 2.0 Network Access
 
@@ -40,6 +40,7 @@ Hands-on Cisco Packet Tracer labs completed while preparing for the **Cisco CCNA
 | 04 | [Dynamic NAT](04-ip-services/04-dynamic-nat/) | NAT pool, ACL, dynamic translations, NAT statistics | 2026-07-09 |
 | 05 | [PAT (NAT Overload)](04-ip-services/05-pat/) | Overload, port-based translation, NAT types compared | 2026-07-09 |
 | 06 | [NTP & Syslog](04-ip-services/06-ntp-syslog/) | NTP client, central syslog, severity levels, timestamps | 2026-07-12 |
+| 07 | [NTP Server on a Router](04-ip-services/07-ntp-server-router/) | ntp master, stratum, NTP authentication, serve-only ACL, Packet Tracer limits | 2026-08-11 |
 
 ## 5.0 Security Fundamentals
 
